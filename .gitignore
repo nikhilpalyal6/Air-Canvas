@@ -1,0 +1,17 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter checkpoints and local runtime state
+.ipynb_checkpoints/
+
+# Downloaded models, datasets, and generated training outputs
+*.pt
+*.pth
+*.onnx
+*.engine
+runs/
+air_canvas/
+datasets/
